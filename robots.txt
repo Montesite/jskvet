@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jskvett.com.br/sitemap.xml
+Sitemap: https://jskvet.com.br/sitemap.xml
