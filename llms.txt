@@ -1,6 +1,6 @@
 # JSKvet
 
-> JSKvet — Clínica veterinária especializada em clínica geral, dermatologia, fisiatria e medicina integrativa. Cuidado completo, diagnóstico preciso e compromisso com a saúde animal.
+> JSKvet — Clínica veterinária especializada em clínica geral, dermatologia, fisiatria, medicina integrativa e banho e tosa. Cuidado completo, diagnóstico preciso e compromisso com a saúde animal.
 
 - Site: https://jskvet.com.br/
 - WhatsApp: +55 44 99934-5721

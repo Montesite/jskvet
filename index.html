@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>JSKvet — Consultório Veterinário e Reabilitação Animal</title>
-  <meta name="description" content="JSKvet — Clínica veterinária especializada em clínica geral, dermatologia, fisiatria e medicina integrativa. Cuidado completo, diagnóstico preciso e compromisso com a saúde animal.">
+  <meta name="description" content="JSKvet — Clínica veterinária especializada em clínica geral, dermatologia, fisiatria, medicina integrativa e banho e tosa. Cuidado completo, diagnóstico preciso e compromisso com a saúde animal.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="JSKvet">
   <meta name="theme-color" content="#6B3322">
@@ -13,13 +13,13 @@
   <meta property="og:type"        content="website">
   <meta property="og:url"         content="https://jskvet.com.br/">
   <meta property="og:title"       content="JSKvet — Consultório Veterinário e Reabilitação Animal">
-  <meta property="og:description" content="Clínica veterinária especializada em clínica geral, dermatologia, fisiatria e medicina integrativa. Cuidado completo, diagnóstico preciso.">
+  <meta property="og:description" content="Clínica veterinária especializada em clínica geral, dermatologia, fisiatria, medicina integrativa e banho e tosa. Cuidado completo, diagnóstico preciso.">
   <meta property="og:image"       content="https://jskvet.com.br/images/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary_large_image">
   <meta name="twitter:title"       content="JSKvet — Consultório Veterinário e Reabilitação Animal">
-  <meta name="twitter:description" content="Clínica veterinária especializada em clínica geral, dermatologia, fisiatria e medicina integrativa.">
+  <meta name="twitter:description" content="Clínica veterinária especializada em clínica geral, dermatologia, fisiatria, medicina integrativa e banho e tosa.">
   <meta name="twitter:image"       content="https://jskvet.com.br/images/og-image.png">
 
   <!-- Favicon -->
@@ -823,6 +823,73 @@
       color: var(--texto-leve);
       font-size: 0.88rem;
       line-height: 1.75;
+    }
+
+    /* ── BANHO E TOSA (destaque em Serviços) ── */
+    .banho-destaque {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      align-items: center;
+      background: var(--branco);
+      border: 1px solid var(--cinza-borda);
+      border-radius: 8px;
+      overflow: hidden;
+      scroll-margin-top: calc(var(--header-h) + 16px);
+    }
+    .banho-foto {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: none;
+      cursor: zoom-in;
+    }
+    .banho-foto img { display: block; width: 100%; height: auto; }
+    .banho-foto:focus-visible { outline: 3px solid var(--verde); outline-offset: -3px; }
+    .banho-texto { padding: 36px 40px; }
+    .banho-texto h3 {
+      font-family: var(--ff-titulo);
+      font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+      line-height: 1.25;
+      color: var(--texto);
+      margin-bottom: 14px;
+    }
+    .banho-texto p {
+      color: var(--texto-leve);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+    .banho-texto p strong { color: var(--texto); }
+    .visor {
+      margin: auto;
+      padding: 0;
+      border: 0;
+      background: none;
+      max-width: none;
+      max-height: none;
+      width: min(94vw, 1600px, 160vh);
+    }
+    .visor::backdrop { background: rgba(44,26,19,0.88); }
+    .visor img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .visor-fechar {
+      position: absolute;
+      top: 10px; right: 10px;
+      width: 44px; height: 44px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--marrom);
+      color: var(--branco);
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    @media (max-width: 1024px) {
+      .banho-destaque { grid-template-columns: minmax(0, 1fr); }
+      .banho-texto { padding: 32px 28px; text-align: center; }
+    }
+    @media (max-width: 480px) {
+      .banho-texto { padding: 26px 20px; }
+      .banho-texto .btn { width: 100%; justify-content: center; min-height: 48px; }
     }
 
     /* ── PRODUTOS ── */
@@ -1804,7 +1871,7 @@
   "@type": "LocalBusiness",
   "name": "JSKvet",
   "url": "https://jskvet.com.br/",
-  "description": "JSKvet — Clínica veterinária especializada em clínica geral, dermatologia, fisiatria e medicina integrativa. Cuidado completo, diagnóstico preciso e compromisso com a saúde animal.",
+  "description": "JSKvet — Clínica veterinária especializada em clínica geral, dermatologia, fisiatria, medicina integrativa e banho e tosa. Cuidado completo, diagnóstico preciso e compromisso com a saúde animal.",
   "image": "https://jskvet.com.br/images/logo.png",
   "telephone": "+5544999345721"
 }
@@ -1927,6 +1994,7 @@
       <span class="marquee-item">Medicina Integrativa <span class="marquee-sep">✦</span></span>
       <span class="marquee-item">Reabilitação Animal <span class="marquee-sep">✦</span></span>
       <span class="marquee-item">Medicina Preventiva <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Banho e Tosa <span class="marquee-sep">✦</span></span>
       <span class="marquee-item">Diagnóstico Preciso <span class="marquee-sep">✦</span></span>
       <span class="marquee-item">Clínica Geral <span class="marquee-sep">✦</span></span>
       <span class="marquee-item">Dermatologia Veterinária <span class="marquee-sep">✦</span></span>
@@ -1934,6 +2002,7 @@
       <span class="marquee-item">Medicina Integrativa <span class="marquee-sep">✦</span></span>
       <span class="marquee-item">Reabilitação Animal <span class="marquee-sep">✦</span></span>
       <span class="marquee-item">Medicina Preventiva <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Banho e Tosa <span class="marquee-sep">✦</span></span>
       <span class="marquee-item">Diagnóstico Preciso <span class="marquee-sep">✦</span></span>
     </div>
   </div>
@@ -1944,7 +2013,7 @@
       <div class="dra-grid">
 
         <div class="dra-foto-wrap fade-left">
-          <img src="images/dra-jessica.jpg" alt="Dra. Jéssica Borges — Médica Veterinária JSKvet" loading="lazy">
+          <img src="images/dra-jessica-2.jpg" alt="Dra. Jéssica Borges — Médica Veterinária JSKvet" loading="lazy">
         </div>
 
         <div class="dra-content fade-right">
@@ -2081,6 +2150,19 @@
           <div class="servico-icon"><i class="fa-solid fa-leaf"></i></div>
           <h3>Medicina integrativa e preventiva</h3>
           <p>Abordagem focada na prevenção de doenças e no equilíbrio do organismo, visando saúde a longo prazo com técnicas complementares e preventivas.</p>
+        </div>
+      </div>
+
+      <div class="banho-destaque fade-up" id="banho-e-tosa">
+        <button type="button" class="banho-foto" id="banhoFoto" aria-label="Ampliar imagem do serviço de banho e tosa">
+          <img src="images/banho-e-tosa.jpg" width="1600" height="900" loading="lazy" alt="Cachorro e gato após o banho, com o aviso: agora também temos banho e tosa na JSKvet">
+        </button>
+        <div class="banho-texto">
+          <h3>Na JSKvet, o cuidado com seu pet ficou ainda mais completo!</h3>
+          <p>Agora contamos com serviço de <strong>Banho e Tosa</strong>, oferecendo carinho, higiene, conforto e cuidado especial para seu melhor amigo.</p>
+          <a href="https://wa.me/5544999345721?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20banho%20e%20tosa." target="_blank" rel="noopener noreferrer" class="btn btn-marrom">
+            <i class="fa-brands fa-whatsapp"></i> Agendar banho e tosa
+          </a>
         </div>
       </div>
     </div>
@@ -2411,6 +2493,7 @@
                   <option>Dermatologia veterinária</option>
                   <option>Fisiatria veterinária</option>
                   <option>Medicina integrativa e preventiva</option>
+                  <option>Banho e tosa</option>
                   <option>Dúvida sobre produtos</option>
                   <option>Outro</option>
                 </select>
@@ -2457,6 +2540,7 @@
             <li><a href="#sobre">Sobre nós</a></li>
             <li><a href="#valores">Missão &amp; Valores</a></li>
             <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#banho-e-tosa">Banho e tosa</a></li>
             <li><a href="#produtos">Produtos</a></li>
             <li><a href="#depoimentos">Depoimentos</a></li>
             <li><a href="#dicas">Dicas de cuidados</a></li>
@@ -2485,6 +2569,12 @@
       </div>
     </div>
   </footer>
+
+  <!-- Visor da imagem de banho e tosa -->
+  <dialog class="visor" id="visor" aria-label="Imagem ampliada">
+    <img src="images/banho-e-tosa.jpg" width="1600" height="900" loading="lazy" alt="Agora também temos banho e tosa na JSKvet">
+    <button type="button" class="visor-fechar" aria-label="Fechar imagem"><i class="fa-solid fa-xmark"></i></button>
+  </dialog>
 
   <!-- MonteSite Badge -->
   <div id="montesite-footer-badge"></div>
@@ -2657,6 +2747,11 @@
       });
     }, { threshold: 0.4 });
     document.querySelectorAll('.section-title').forEach(el => titleObs.observe(el));
+
+    // ── VISOR DA IMAGEM DE BANHO E TOSA ──
+    const visor = document.getElementById('visor');
+    document.getElementById('banhoFoto').addEventListener('click', () => visor.showModal());
+    visor.addEventListener('click', () => visor.close());
 
     // ── TILT 3D NOS CARDS DE SERVIÇO E PRODUTO ──
     document.querySelectorAll('.servico-card, .produto-card').forEach(card => {
